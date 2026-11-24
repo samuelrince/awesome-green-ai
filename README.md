@@ -113,9 +113,9 @@ Generic tools:
 
 ### Emission Factors and Datasets
 
-*Open datasets to estimate the environmental impacts of AI usage.*
+*Datasets to estimate the environmental impacts of AI usage.*
 
-* [SOMA AI Emission Factors (SAEF)](https://doi.org/10.5281/zenodo.20443585) - Carbon and water factors per million tokens for LLM inference, by model class and by 143 AWS, Azure and Google Cloud regions, CC BY 4.0, with a standard-library Python calculator. Built on ML.ENERGY Leaderboard data.
+* [SOMA AI Emission Factors (SAEF)](https://doi.org/10.5281/zenodo.20443585) - Carbon and water factors per million tokens for LLM inference, by model class and by 143 AWS, Azure and Google Cloud regions, free for non-commercial use (commercial licence for companies), with a standard-library Python calculator. Built on ML.ENERGY Leaderboard data.
 
 
 ## 📚 Papers
