@@ -206,6 +206,7 @@ Generic tools:
 * Counting Carbon: A Survey of Factors Influencing the Emissions of Machine Learning - [Luccioni et al. (2023)](https://arxiv.org/abs/2302.08476)
 * How to estimate carbon footprint when training deep learning models? A guide and review - [Bouza et al. (2023)](https://iopscience.iop.org/article/10.1088/2515-7620/acf81b/meta)
 * Towards Efficient Generative Large Language Model Serving: A Survey from Algorithms to Systems - [Miao et al. (2023)](https://arxiv.org/abs/2312.15234)
+* Machine Learning for Renewable-Powered Data Centers and AI Workloads: Sustainability Evidence from Simulation to Field - [Sajjadi Mohammadabadi et al. (2026)](https://www.mdpi.com/2071-1050/18/23/12320)
 
 
 ## 🏢 Reports
